@@ -1,1 +1,1 @@
-<iframe src="https://giphy.com/embed/c4MCxq0CQbTZP9HTv6" width="480" height="307" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/c4MCxq0CQbTZP9HTv6">via GIPHY</a></p>
+![](https://giphy.com/embed/c4MCxq0CQbTZP9HTv6)
