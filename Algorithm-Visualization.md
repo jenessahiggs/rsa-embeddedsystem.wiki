@@ -1,1 +1,0 @@
-![](https://giphy.com/gifs/c4MCxq0CQbTZP9HTv6)
